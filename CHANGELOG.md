@@ -4,6 +4,13 @@ Notable changes are recorded here. Versions use Semantic Versioning. Entries bef
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-11-30
+
+### Maintenance
+
+* merge published release metadata ([2260aa9](https://github.com/ItsAnunesS/agent-workbench/commit/2260aa94adc494183e6c5d573448f40093fe7d97))
+* replace cancelled studio workspace example ([0246443](https://github.com/ItsAnunesS/agent-workbench/commit/0246443fb9ebacea6950375709560d19704a727e))
+
 ## [0.13.0] - 2026-11-19
 
 ### Changed
