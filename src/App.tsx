@@ -2089,7 +2089,7 @@ export default function App() {
                       value={formName}
                       placeholder={
                         dialog === "environment"
-                          ? t("e.g. Nexlo Games")
+                          ? t("e.g. Example Workspace")
                           : t("e.g. Agent Workbench")
                       }
                       onChange={(event) => setFormName(event.target.value)}

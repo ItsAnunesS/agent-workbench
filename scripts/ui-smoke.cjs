@@ -73,10 +73,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || "playwright");
   await page
     .getByRole("button", { name: "Create environment", exact: true })
     .click();
-  await page.getByLabel("Name", { exact: true }).fill("Nexlo Games");
+  await page.getByLabel("Name", { exact: true }).fill("Example Workspace");
   await page.getByRole("button", { name: "Create", exact: true }).click();
   await page
-    .getByRole("button", { name: "Environment Nexlo Games", exact: true })
+    .getByRole("button", { name: "Environment Example Workspace", exact: true })
     .waitFor();
   assert.equal(
     await page
